@@ -36,7 +36,7 @@
     "check": "node scripts/validate-theme.mjs && node --check src/assets/js/main.js"
   },
   "devDependencies": {
-    "sass": "^1.69.0",
+    "sass": "^2.3.0",
     "webpack": "^5.89.0"
   }
 }
